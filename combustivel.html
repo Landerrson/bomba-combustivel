@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="combustivel.css">
+    <title>Bomba De combustível</title>
+</head>
+<body>
+    <div class="main-div">
+        <div class="titulo">Simulador Bomba de Cobustível</div><br>
+        <div class="tipoCombustivel">
+            Selecione o tipo de combustível<br>
+        <Button id="diesel" class="btn">Diesel</Button><br>
+        <Button id="gasolina" class="btn">Gasolina</Button><br>
+        <Button id="etanol" class="btn">Etanol</Button>
+        </div>
+        <div id="litros" class="div"><br>
+            informe quanto deseja abastecer? (em R$)<br>
+            <input type="number" id="valor" class="input">
+            <button class="btn" onclick="calcular()">Abastecer</button>
+        </div><br>
+        <div id="resultado">Total a pagar: R$0,00</div>
+    </div>
+    <script src="combustivel.js"></script>
+</body>
+</html>
